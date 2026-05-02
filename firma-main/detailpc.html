@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Proyek - Aplikasi Pengelolaan Keuangan Cerdas | Firma Saputra</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/detail.css">
+</head>
+
+<body>
+  <div class="loading-overlay">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p>Memuat Detail Proyek...</p>
+    </div>
+  </div>
+
+  <header class="header animated-header">
+    <div class="header-content">
+      <div class="logo animate-float">Firma Saputra</div>
+      <a href="index.html" class="back-btn animated-back-btn">
+        <i class="uil uil-arrow-left"></i>
+        Kembali ke Portfolio
+      </a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="project-header" data-aos="fade-up">
+      <!-- <div class="project-image-container">
+        <img class="project-image" src="assets/images/1.jpeg" alt="Aplikasi Keuangan Cerdas" />
+        <div class="image-overlay">
+          <div class="overlay-content">
+            <i class="uil uil-play play-icon"></i>
+            <p>Lihat Demo</p>
+          </div>
+        </div>
+      </div> -->
+      <div class="project-category animate-badge" data-aos="zoom-in" data-aos-delay="200">Mobile App</div>
+      <h1 class="project-title" data-aos="fade-up" data-aos-delay="300">Aplikasi Pengelolaan Keuangan Cerdas</h1>
+    </div>
+
+    <div class="project-content">
+      <div class="project-description" data-aos="fade-right" data-aos-delay="400">
+        <div class="content-section">
+          <h3 class="section-title">
+            <i class="uil uil-file-alt"></i>
+            Deskripsi Proyek
+          </h3>
+          <p>
+            Aplikasi Pengelolaan Keuangan Cerdas adalah aplikasi mobile yang dirancang
+            untuk membantu pengguna mencatat, mengontrol, dan menganalisis keuangan pribadi.
+            Pengguna dapat mengelola pemasukan, pengeluaran, membuat anggaran,
+            serta memantau laporan keuangan secara otomatis.
+          </p>
+          <p>
+            Dengan tampilan antarmuka yang modern dan mudah digunakan, aplikasi ini membantu
+            pengguna memahami pola finansial mereka dan membuat keputusan keuangan yang lebih tepat.
+          </p>
+        </div>
+
+        <div class="content-section" data-aos="fade-up" data-aos-delay="500">
+          <h3 class="section-title">
+            <i class="uil uil-star"></i>
+            Fitur Utama
+          </h3>
+          <ul class="features-list">
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="600">
+              <div class="feature-icon"><i class="uil uil-wallet"></i></div>
+              <span>Pencatatan pemasukan dan pengeluaran harian</span>
+            </li>
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="700">
+              <div class="feature-icon"><i class="uil uil-chart"></i></div>
+              <span>Grafik analisis keuangan secara real-time</span>
+            </li>
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="800">
+              <div class="feature-icon"><i class="uil uil-target"></i></div>
+              <span>Pembuatan anggaran bulanan dan per kategori</span>
+            </li>
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="900">
+              <div class="feature-icon"><i class="uil uil-calculator"></i></div>
+              <span>Perhitungan otomatis saldo keuangan</span>
+            </li>
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="1000">
+              <div class="feature-icon"><i class="uil uil-history"></i></div>
+              <span>Riwayat transaksi lengkap dengan filter</span>
+            </li>
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="1100">
+              <div class="feature-icon"><i class="uil uil-cloud-sync"></i></div>
+              <span>Sinkronisasi ke cloud dengan backup otomatis</span>
+            </li>
+            <li class="feature-item" data-aos="fade-left" data-aos-delay="1200">
+              <div class="feature-icon"><i class="uil uil-mobile-android"></i></div>
+              <span>Support Android & iOS</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="content-section" data-aos="fade-up" data-aos-delay="600">
+          <h3 class="section-title">
+            <i class="uil uil-puzzle-piece"></i>
+            Tantangan & Solusi
+          </h3>
+
+          <div class="challenge-solution">
+            <div class="challenge-item">
+              <h4>🎯 Tantangan</h4>
+              <p>
+                Menyediakan analisis keuangan yang lengkap namun tetap mudah dipahami oleh pengguna awam.
+              </p>
+            </div>
+            <div class="solution-item">
+              <h4>💡 Solusi</h4>
+              <p>
+                Mendesain dashboard visual dengan grafik interaktif yang merangkum kondisi keuangan secara ringkas.
+              </p>
+            </div>
+          </div>
+
+          <div class="challenge-solution">
+            <div class="challenge-item">
+              <h4>🎯 Tantangan</h4>
+              <p>
+                Mengelola sinkronisasi data antar perangkat tanpa mengorbankan performa aplikasi.
+              </p>
+            </div>
+            <div class="solution-item">
+              <h4>💡 Solusi</h4>
+              <p>
+                Menggunakan Firebase dan SQLite untuk kombinasi antara akses offline dan backup cloud otomatis.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-sidebar" data-aos="fade-left" data-aos-delay="500">
+        <div class="sidebar-card info-card" data-aos="zoom-in" data-aos-delay="600">
+          <h4><i class="uil uil-info-circle"></i> Informasi Proyek</h4>
+          <div class="project-info-item"><span class="info-label">Status:</span><span
+              class="info-value status-completed"><i class="uil uil-check-circle"></i> Completed</span></div>
+          <div class="project-info-item"><span class="info-label">Durasi:</span><span class="info-value">2 Bulan</span>
+          </div>
+          <div class="project-info-item"><span class="info-label">Tim:</span><span class="info-value">1 Developer</span>
+          </div>
+          <div class="project-info-item"><span class="info-label">Platform:</span><span class="info-value">Android &
+              iOS</span></div>
+        </div>
+
+        <div class="sidebar-card tech-card" data-aos="zoom-in" data-aos-delay="700">
+          <h4><i class="uil uil-wrench"></i> Teknologi yang Digunakan</h4>
+          <div class="tech-tags">
+            <span class="tech-tag flutter">Flutter</span>
+            <span class="tech-tag dart">Dart</span>
+            <span class="tech-tag firebase">Firebase</span>
+            <span class="tech-tag database">SQLite</span>
+            <span class="tech-tag api">REST API</span>
+            <span class="tech-tag charts">Charts</span>
+            <span class="tech-tag design">Figma</span>
+          </div>
+        </div>
+
+        <div class="sidebar-card action-card" data-aos="zoom-in" data-aos-delay="800">
+          <h4><i class="uil uil-rocket"></i> Aksi</h4>
+          <a href="#" class="btn btn-demo"><i class="uil uil-external-link-alt"></i> Live Demo</a>
+          <a href="https://github.com/firma30/aplikasi-pengelola-keuangan" class="btn btn-code"><i
+              class="uil uil-github"></i> View Code</a>
+        </div>
+
+        <div class="sidebar-card contact-card" data-aos="zoom-in" data-aos-delay="900">
+          <h4><i class="uil uil-envelope"></i> Hubungi untuk Proyek Serupa</h4>
+          <p>Tertarik membuat aplikasi keuangan? Mari diskusi!</p>
+          <a href="mailto:firmasaputra2019@gmail.com?subject=Diskusi%20Aplikasi%20Keuangan" class="btn btn-contact"><i
+              class="uil uil-message"></i> Hubungi Saya</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery" data-aos="fade-up" data-aos-delay="1000">
+      <h3><i class="uil uil-images"></i> Screenshots Aplikasi</h3>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="1100">
+          <img src="assets/images/pc/Untitled design (3).jpg" alt="Dashboard Keuangan" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Dashboard Keuangan</h4>
+            <p>Ringkasan pemasukan & pengeluaran</p>
+          </div>
+        </div>
+        <!-- <div class="gallery-item" data-aos="zoom-in" data-aos-delay="1200">
+          <img src="assets/images/1.jpeg" alt="Catatan Transaksi" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Catatan Transaksi</h4>
+            <p>Kelola transaksi harian dengan mudah</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="1300">
+          <img src="assets/images/1.jpeg" alt="Analisis Keuangan" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Analisis Keuangan</h4>
+            <p>Grafik interaktif untuk memahami pola finansial</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="1400">
+          <img src="assets/images/1.jpeg" alt="Pengaturan Akun" loading="lazy">
+          <div class="gallery-overlay">
+            <h4>Pengaturan Akun</h4>
+            <p>Kelola profil dan preferensi aplikasi</p>
+          </div>
+        </div> -->
+      </div>
+    </div>
+
+    <div class="progress-section" data-aos="fade-up" data-aos-delay="1500">
+      <h3>Development Progress</h3>
+      <div class="progress-container">
+        <div class="progress-item">
+          <span class="progress-label">UI/UX Design</span>
+          <div class="progress-bar">
+            <div class="progress-fill" data-progress="100"></div>
+          </div>
+          <span class="progress-percentage">100%</span>
+        </div>
+        <div class="progress-item">
+          <span class="progress-label">Frontend Development</span>
+          <div class="progress-bar">
+            <div class="progress-fill" data-progress="95"></div>
+          </div>
+          <span class="progress-percentage">95%</span>
+        </div>
+        <div class="progress-item">
+          <span class="progress-label">Backend Integration</span>
+          <div class="progress-bar">
+            <div class="progress-fill" data-progress="90"></div>
+          </div>
+          <span class="progress-percentage">90%</span>
+        </div>
+        <div class="progress-item">
+          <span class="progress-label">Testing</span>
+          <div class="progress-bar">
+            <div class="progress-fill" data-progress="100"></div>
+          </div>
+          <span class="progress-percentage">100%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-to-top" id="scrollToTop">
+    <i class="uil uil-arrow-up"></i>
+  </div>
+
+  <div class="floating-actions">
+    <div class="fab-main"><i class="uil uil-plus"></i></div>
+    <div class="fab-option" data-tooltip="Share Project"><i class="uil uil-share"></i></div>
+    <div class="fab-option" data-tooltip="Download PDF"><i class="uil uil-download-alt"></i></div>
+    <div class="fab-option" data-tooltip="Contact Developer"><i class="uil uil-message"></i></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/detail.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Desain Grafis | Firma Saputra</title>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .portfolio-hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 6rem 2rem 4rem;
+      text-align: center;
+    }
+
+    .portfolio-hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .portfolio-hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      opacity: 0.9;
+    }
+
+    .portfolio-stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      margin-top: 2rem;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .portfolio-filters {
+      background: var(--bg-primary);
+      padding: 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .filter-btn {
+      padding: 0.75rem 1.5rem;
+      border: 2px solid var(--border-color);
+      background: var(--bg-primary);
+      border-radius: 25px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      color: var(--text-secondary);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--primary-color);
+      color: white;
+      border-color: var(--primary-color);
+      transform: translateY(-2px);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 2rem;
+      padding: 3rem 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .design-card {
+      background: var(--bg-primary);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .design-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .design-image {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .design-card:hover .design-image {
+      transform: scale(1.05);
+    }
+
+    .design-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(37, 99, 235, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .design-card:hover .design-overlay {
+      opacity: 1;
+    }
+
+    .overlay-content {
+      text-align: center;
+      color: white;
+    }
+
+    .overlay-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .overlay-category {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin-bottom: 1rem;
+    }
+
+    .overlay-btn {
+      background: white;
+      color: var(--primary-color);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .overlay-btn:hover {
+      background: var(--bg-secondary);
+      transform: scale(1.05);
+    }
+
+    .design-info {
+      padding: 1.5rem;
+    }
+
+    .design-category {
+      color: var(--primary-color);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.5rem;
+    }
+
+    .design-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .design-description {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .design-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .design-tag {
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      padding: 0.3rem 0.7rem;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .cta-section {
+      background: var(--bg-primary);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .cta-section p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .portfolio-hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .portfolio-stats {
+        gap: 2rem;
+      }
+
+      .stat-number {
+        font-size: 2rem;
+      }
+
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+        padding: 2rem 1rem;
+      }
+
+      .design-card {
+        margin: 0 auto;
+        max-width: 400px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">Firma Saputra</div>
+      <a href="index.html" class="back-btn">
+        <i class="uil uil-arrow-left"></i>
+        Kembali ke Home
+      </a>
+    </div>
+  </header>
+  <div class="portfolio-grid">
+    <!-- Brand Identity Projects -->
+    <div class="design-card" data-category="branding">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/brand-identity-1.jpg" alt="TechFlow Brand Identity" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">TechFlow Brand Identity</div>
+            <div class="overlay-category">Brand Identity</div>
+            <a href="detail-grafis.html" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Brand Identity</div>
+        <h3 class="design-title">TechFlow Startup Branding</h3>
+        <p class="design-description">Complete brand identity untuk startup teknologi dengan fokus pada clean design dan modern approach.</p>
+        <div class="design-tags">
+          <span class="design-tag">Logo Design</span>
+          <span class="design-tag">Brand Guidelines</span>
+          <span class="design-tag">Stationery</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="design-card" data-category="branding">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/restaurant-brand.jpg" alt="Restaurant Branding" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Warung Nusantara</div>
+            <div class="overlay-category">Restaurant Branding</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Brand Identity</div>
+        <h3 class="design-title">Warung Nusantara Brand</h3>
+        <p class="design-description">Brand identity untuk restaurant traditional dengan sentuhan modern dan nuansa Indonesia.</p>
+        <div class="design-tags">
+          <span class="design-tag">Food & Beverage</span>
+          <span class="design-tag">Traditional</span>
+          <span class="design-tag">Menu Design</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Poster & Flyer Projects -->
+    <div class="design-card" data-category="poster">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/music-festival.jpg" alt="Music Festival Poster" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Music Festival 2024</div>
+            <div class="overlay-category">Event Poster</div>
+            <a href="detail-poster.html" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Poster Design</div>
+        <h3 class="design-title">Surabaya Music Festival</h3>
+        <p class="design-description">Poster design yang energik dan vibrant untuk event musik tahunan di Surabaya.</p>
+        <div class="design-tags">
+          <span class="design-tag">Event</span>
+          <span class="design-tag">Music</span>
+          <span class="design-tag">Festival</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="design-card" data-category="poster">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/seminar-poster.jpg" alt="Business Seminar Poster" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Business Seminar</div>
+            <div class="overlay-category">Educational Poster</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Poster Design</div>
+        <h3 class="design-title">Digital Marketing Seminar</h3>
+        <p class="design-description">Professional poster design untuk seminar bisnis dengan tema digital marketing.</p>
+        <div class="design-tags">
+          <span class="design-tag">Business</span>
+          <span class="design-tag">Professional</span>
+          <span class="design-tag">Education</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Packaging Projects -->
+    <div class="design-card" data-category="packaging">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/coffee-packaging.jpg" alt="Coffee Packaging" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Kopi Nusantara</div>
+            <div class="overlay-category">Product Packaging</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Packaging Design</div>
+        <h3 class="design-title">Coffee Bean Packaging</h3>
+        <p class="design-description">Desain kemasan premium untuk produk kopi specialty dengan nuansa tradisional Indonesia.</p>
+        <div class="design-tags">
+          <span class="design-tag">Coffee</span>
+          <span class="design-tag">Premium</span>
+          <span class="design-tag">Traditional</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Digital Design Projects -->
+    <div class="design-card" data-category="digital">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/social-media-kit.jpg" alt="Social Media Kit" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Social Media Kit</div>
+            <div class="overlay-category">Digital Design</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Digital Design</div>
+        <h3 class="design-title">Instagram Feed Design</h3>
+        <p class="design-description">Consistent social media design untuk brand fashion dengan aesthetic yang cohesive.</p>
+        <div class="design-tags">
+          <span class="design-tag">Social Media</span>
+          <span class="design-tag">Fashion</span>
+          <span class="design-tag">Instagram</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="design-card" data-category="digital">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/web-banner.jpg" alt="Web Banner Design" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">E-commerce Banner</div>
+            <div class="overlay-category">Web Design</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Digital Design</div>
+        <h3 class="design-title">E-commerce Web Banner</h3>
+        <p class="design-description">Banner promosi untuk online shop dengan design yang eye-catching dan conversion-focused.</p>
+        <div class="design-tags">
+          <span class="design-tag">E-commerce</span>
+          <span class="design-tag">Promotion</span>
+          <span class="design-tag">Web</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Editorial Projects -->
+    <div class="design-card" data-category="editorial">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/magazine-layout.jpg" alt="Magazine Layout" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Tech Magazine</div>
+            <div class="overlay-category">Editorial Design</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Editorial Design</div>
+        <h3 class="design-title">Technology Magazine Layout</h3>
+        <p class="design-description">Layout design untuk majalah teknologi dengan fokus pada readability dan visual hierarchy.</p>
+        <div class="design-tags">
+          <span class="design-tag">Magazine</span>
+          <span class="design-tag">Layout</span>
+          <span class="design-tag">Technology</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="design-card" data-category="editorial">
+      <div class="design-image-container" style="position: relative; overflow: hidden;">
+        <img class="design-image" src="assets/images/annual-report.jpg" alt="Annual Report" />
+        <div class="design-overlay">
+          <div class="overlay-content">
+            <div class="overlay-title">Annual Report</div>
+            <div class="overlay-category">Corporate Design</div>
+            <a href="#" class="overlay-btn">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      <div class="design-info">
+        <div class="design-category">Editorial Design</div>
+        <h3 class="design-title">Corporate Annual Report</h3>
+        <p class="design-description">Professional annual report design dengan infographic dan data visualization yang menarik.</p>
+        <div class="design-tags">
+          <span class="design-tag">Corporate</span>
+          <span class="design-tag">Report</span>
+          <span class="design-tag">Infographic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Tertarik Bekerja Sama?</h2>
+      <p>
+        Saya siap membantu mewujudkan ide kreatif Anda menjadi desain yang impactful dan memorable. 
+        Mari diskusikan project Anda dan ciptakan sesuatu yang luar biasa bersama!
+      </p>
+      <a href="mailto:firmasaputra2019@gmail.com?subject=Konsultasi%20Project%20Desain" class="btn btn-primary">
+        <i class="uil uil-message"></i>
+        Mulai Project Baru
+      </a>
+    </div>
+  </section>
+
+  <script>
+    // Filter functionality
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const designCards = document.querySelectorAll('.design-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        filterBtns.forEach(b => b.classList.remove('active'));
+        // Add active class to clicked button
+        btn.classList.add('active');
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        designCards.forEach(card => {
+          if (filterValue === 'all') {
+            card.style.display = 'block';
+          } else {
+            if (card.getAttribute('data-category') === filterValue) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          }
+        });
+      });
+    });
+
+    // Smooth scroll and animation on scroll
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Observe all design cards
+    designCards.forEach(card => {
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(20px)';
+      card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>

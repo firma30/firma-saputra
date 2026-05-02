@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Firma Saputra</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <!-- Loading Animation -->
+  <div class="loading-overlay">
+    <div class="loading-content">
+      <div class="loading-spinner"></div>
+      <p>Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-full">Firma Saputra</span>
+        <span class="logo-short">FS</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Beranda</a></li>
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#experience" class="nav-link">Pengalaman</a></li>
+        <li><a href="#projects" class="nav-link">Proyek</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+          <i class="uil uil-moon"></i>
+        </button>
+        <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle Menu">
+          <i class="uil uil-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 data-aos="fade-up" data-aos-delay="100" class="typing-text"></h1>
+        <p class="subtitle" data-aos="fade-up" data-aos-delay="200">Web & Mobile Developer</p>
+        <p class="description" data-aos="fade-up" data-aos-delay="300">
+          Lulusan Teknologi Informasi yang memiliki ketertarikan di bidang IT dan desain.
+          Berpengalaman dalam pengembangan aplikasi mobile menggunakan Flutter dan Firebase,
+          serta desain konten visual.
+        </p>
+        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+          <a href="mailto:firmasaputra2019@gmail.com" class="btn btn-primary">
+            <i class="uil uil-message"></i>
+            Hubungi Saya
+          </a>
+          <a href="assets/cv.pdf" class="btn btn-outline" download>
+            <i class="uil uil-download-alt"></i>
+            Download CV
+          </a>
+        </div>
+        <div class="social-links" data-aos="fade-up" data-aos-delay="500">
+          <a href="https://www.instagram.com/f.firr_/" class="social-link" target="_blank">
+            <i class="uil uil-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/firma-saputra-09577a290/" class="social-link" target="_blank">
+            <i class="uil uil-linkedin"></i>
+          </a>
+          <a href="https://github.com/firma30" class="social-link" target="_blank">
+            <i class="uil uil-github"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="zoom-in" data-aos-delay="600">
+        <div class="profile-image-container">
+          <img src="assets/images/profil.png" alt="Firma Saputra" class="profile-image">
+        </div>
+      </div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="bg-animation">
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Tentang Saya</h2>
+        <p>Mengenal lebih dekat tentang latar belakang dan keahlian saya</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-content" data-aos="fade-right" data-aos-delay="200">
+          <h3>Perkenalan</h3>
+          <p>
+            Saya adalah lulusan Teknologi Informasi dari Politeknik Aceh dengan passion
+            yang kuat di bidang pengembangan aplikasi mobile, web & desain UI/UX. Memiliki
+            pengalaman dalam mengembangkan aplikasi menggunakan Flutter dan berbagai
+            teknologi modern lainnya.
+          </p>
+          <p>
+            Saya memiliki kemampuan bekerja mandiri maupun dalam tim, cepat belajar,
+            dan selalu antusias mengikuti perkembangan teknologi terbaru dalam industri IT.
+          </p>
+          <a href="assets/cv.pdf" class="btn btn-primary" download>
+            <i class="uil uil-download-alt"></i>
+            Download CV
+          </a>
+        </div>
+        <div class="skills-grid" data-aos="fade-left" data-aos-delay="400">
+          <div class="skill-category" data-aos="zoom-in" data-aos-delay="500">
+            <h4>Bahasa Pemrograman</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Dart</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-category" data-aos="zoom-in" data-aos-delay="600">
+            <h4>Framework & Tools</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Flutter</span>
+              <span class="skill-tag">Laravel</span>
+              <span class="skill-tag">CodeIgniter</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+          <div class="skill-category" data-aos="zoom-in" data-aos-delay="700">
+            <h4>Desain Grafis</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">Adobe Photoshop</span>
+              <span class="skill-tag">CorelDraw</span>
+            </div>
+          </div>
+          <div class="skill-category" data-aos="zoom-in" data-aos-delay="800">
+            <h4>Lainnya</h4>
+            <div class="skill-tags">
+              <span class="skill-tag">REST API</span>
+              <span class="skill-tag">UI/UX Design</span>
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">Teamwork</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Pengalaman</h2>
+        <p>Perjalanan karir dan pengalaman kerja saya</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+          <div class="timeline-date">2023 - 2024</div>
+          <div class="timeline-title">Flutter Developer Intern</div>
+          <div class="timeline-company">WebMedia</div>
+          <div class="timeline-description">
+            <ul>
+              <li>Menerjemahkan desain dari Figma ke kode Flutter untuk aplikasi mobile</li>
+              <li>Membuat dan mengelola REST API menggunakan PHP Native untuk kebutuhan aplikasi</li>
+              <li>Bertanggung jawab terhadap backend aplikasi web, termasuk koneksi database dan logika server</li>
+              <li>Berkolaborasi dengan tim untuk memastikan integrasi frontend dan backend berjalan lancar</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+          <div class="timeline-date">2020 - Sekarang</div>
+          <div class="timeline-title">Freelancer</div>
+          <div class="timeline-company">Independen</div>
+          <div class="timeline-description">
+            <ul>
+              <li>Mengerjakan berbagai tugas kuliah dan proyek mahasiswa di bidang Teknologi Informasi</li>
+              <li>Melakukan debugging, perbaikan program, dan pembuatan laporan</li>
+              <li>Mendesain berbagai kebutuhan visual seperti poster, banner, feed Instagram, logo usaha, dan materi
+                promosi lainnya</li>
+              <li>Melayani kebutuhan desain untuk individu maupun UMKM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Proyek</h2>
+        <p>Beberapa proyek yang telah saya kerjakan</p>
+      </div>
+
+      <div class="project-slider-wrapper">
+        <div class="project-slider" id="projectSlider">
+
+          <!-- Project 1 -->
+          <div class="project-slide" onclick="window.location.href='detailpc.html'" style="cursor: pointer;">
+            <div class="project-card-large">
+              <div class="project-image-large">
+                <img src="assets/images/appsm.jpg" alt="Pengelolaan Keuangan Cerdas">
+              </div>
+              <div class="project-content-large">
+                <!-- <div class="project-number">Project 01</div> -->
+                <h3 class="project-title-large">Pengelolaan Keuangan Cerdas</h3>
+                <div class="project-location">
+                  <i class="uil uil-map-marker"></i>
+                  <span>Indonesia, Jakarta</span>
+                </div>
+                <p class="project-description-large">
+                  Aplikasi mobile yang membantu pengguna mencatat pemasukan dan pengeluaran, membuat anggaran, serta
+                  memantau
+                  laporan dan grafik keuangan secara otomatis.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Flutter</span>
+                  <span class="project-tag">RESTful API</span>
+                  <span class="project-tag">SQLite</span>
+                  <span class="project-tag">Firebase</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://play.google.com/store" target="_blank" class="project-link-btn"
+                    onclick="event.stopPropagation();">Playstore →</a>
+                  <a href="https://github.com/firma30/aplikasi-pengelola-keuangan" target="_blank"
+                    class="project-link-btn" onclick="event.stopPropagation();">GitHub →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 - Tambahkan project lain jika ada -->
+          <!-- <div class="project-slide" onclick="window.location.href='project-detail-2.html'" style="cursor: pointer;">
+            <div class="project-card-large">
+              <div class="project-image-large">
+                <img src="assets/images/project2.png" alt="Project 2">
+              </div>
+              <div class="project-content-large">
+                <div class="project-number">Project 02</div>
+                <h3 class="project-title-large">Nama Project 2</h3>
+                <div class="project-location">
+                  <i class="uil uil-map-marker"></i>
+                  <span>Lokasi Project</span>
+                </div>
+                <p class="project-description-large">
+                  Deskripsi project kedua...
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Tech 1</span>
+                  <span class="project-tag">Tech 2</span>
+                </div>
+                <div class="project-links">
+                  <a href="#" target="_blank" class="project-link-btn" onclick="event.stopPropagation();">Link →</a>
+                </div>
+              </div>
+            </div>
+          </div> -->
+
+        </div>
+
+        <!-- Navigation Arrows -->
+        <!-- <div class="slider-arrow slider-arrow-prev" id="prevBtn">
+          <i class="uil uil-angle-left"></i>
+        </div>
+        <div class="slider-arrow slider-arrow-next" id="nextBtn">
+          <i class="uil uil-angle-right"></i>
+        </div> -->
+      </div>
+
+      <!-- Slider Indicators -->
+      <!-- <div class="slider-indicators">
+        <div class="indicator active"></div>
+        <div class="indicator"></div>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <h2>Hubungi Saya</h2>
+        <p>Mari berkolaborasi untuk mewujudkan proyek impian Anda</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+          <h3>Informasi Kontak</h3>
+          <div class="contact-item">
+            <i class="uil uil-envelope"></i>
+            <span>firmasaputra2019@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="uil uil-phone"></i>
+            <span>+62822-5820-9941</span>
+          </div>
+          <div class="contact-item">
+            <i class="uil uil-map-marker"></i>
+            <span>Aceh, Indonesia</span>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/f.firr_/" class="social-link" target="_blank">
+              <i class="uil uil-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/firma-saputra-09577a290/" class="social-link" target="_blank">
+              <i class="uil uil-linkedin"></i>
+            </a>
+            <a href="https://github.com/firma30" class="social-link" target="_blank">
+              <i class="uil uil-github"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" data-aos="fade-left" data-aos-delay="400">
+          <div class="form-group">
+            <label for="name">Nama</label>
+            <input type="text" id="name" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subjek</label>
+            <input type="text" id="subject" class="form-input" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" class="form-textarea" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="uil uil-message"></i>
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Firma Saputra. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <div class="scroll-to-top" id="scrollToTop">
+    <i class="uil uil-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
